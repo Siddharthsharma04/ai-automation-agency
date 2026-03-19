@@ -1,10 +1,11 @@
 import { SplineSceneBasic } from "@/components/ui/spline-scene-basic"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { CheckCircle2, Star, Users, Zap, TrendingUp, MessageSquare } from "lucide-react"
+import { CheckCircle2, Star, Users, Zap, TrendingUp, MessageSquare, Lightbulb, Shield, BarChart3 } from "lucide-react"
+import { Footer } from "@/components/footer"
 
 export default function Home() {
   return (
-    <div className="flex flex-col gap-20 pb-20">
+    <div className="flex flex-col gap-20">
       {/* Hero Section */}
       <section className="container mx-auto px-4 mt-10">
         <SplineSceneBasic />
@@ -28,6 +29,67 @@ export default function Home() {
           <div className="flex flex-col gap-2">
             <h3 className="text-4xl font-bold text-blue-500">45%</h3>
             <p className="text-zinc-400">Efficiency Boost</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Why AI Automation Section */}
+      <section className="container mx-auto px-4 py-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 className="text-4xl font-bold mb-8 text-white">Why Invest in <span className="text-blue-500">AI Automation</span>?</h2>
+            <div className="space-y-8">
+              <div className="flex gap-4">
+                <div className="p-3 bg-blue-600/10 rounded-xl h-fit">
+                  <Lightbulb className="w-6 h-6 text-blue-500" />
+                </div>
+                <div>
+                  <h4 className="font-semibold text-lg text-white mb-2">Unleash Human Potential</h4>
+                  <p className="text-zinc-400">Remove the drudgery of repetitive data entry and administrative tasks. Let your team focus on high-level strategy and creative problem solving.</p>
+                </div>
+              </div>
+              <div className="flex gap-4">
+                <div className="p-3 bg-blue-600/10 rounded-xl h-fit">
+                  <Shield className="w-6 h-6 text-blue-500" />
+                </div>
+                <div>
+                  <h4 className="font-semibold text-lg text-white mb-2">Eliminate Human Error</h4>
+                  <p className="text-zinc-400">AI models don't get tired or lose focus. Our automation ensures 100% accuracy in data processing, financial reporting, and compliance monitoring.</p>
+                </div>
+              </div>
+              <div className="flex gap-4">
+                <div className="p-3 bg-blue-600/10 rounded-xl h-fit">
+                  <BarChart3 className="w-6 h-6 text-blue-500" />
+                </div>
+                <div>
+                  <h4 className="font-semibold text-lg text-white mb-2">Infinite Scalability</h4>
+                  <p className="text-zinc-400">Traditional scaling requires linear hiring. AI automation allows your operations to grow exponentially while your overhead remains constant.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="bg-zinc-900 border border-white/5 p-1 rounded-3xl overflow-hidden shadow-2xl">
+            <div className="bg-zinc-950 p-8 rounded-[1.4rem]">
+              <h3 className="text-2xl font-bold mb-6 text-blue-500">The Automation Lifecycle</h3>
+              <div className="space-y-6">
+                <div className="p-4 bg-white/5 rounded-xl border-l-4 border-blue-500">
+                  <p className="text-xs font-bold text-zinc-500 mb-1 uppercase tracking-widest">Phase 01</p>
+                  <p className="text-zinc-200">Audit & Discovery of manual bottlenecks.</p>
+                </div>
+                <div className="p-4 bg-white/5 rounded-xl border-l-4 border-zinc-700">
+                  <p className="text-xs font-bold text-zinc-500 mb-1 uppercase tracking-widest">Phase 02</p>
+                  <p className="text-zinc-200">Custom Model Training & Workflow Design.</p>
+                </div>
+                <div className="p-4 bg-white/5 rounded-xl border-l-4 border-zinc-700">
+                  <p className="text-xs font-bold text-zinc-500 mb-1 uppercase tracking-widest">Phase 03</p>
+                  <p className="text-zinc-200">Seamless API Integration & Pilot Testing.</p>
+                </div>
+                <div className="p-4 bg-white/5 rounded-xl border-l-4 border-zinc-700">
+                  <p className="text-xs font-bold text-zinc-500 mb-1 uppercase tracking-widest">Phase 04</p>
+                  <p className="text-zinc-200">Full Launch & Autonomous Optimization.</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -119,12 +181,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="border-t border-white/5 py-10">
-        <div className="container mx-auto px-4 text-center">
-          <p className="text-zinc-500 text-sm">© 2026 AI Auto Automation Services. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   )
 }
